@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <title>DashP Monogram Logo</title>
+  <!-- Unified 'dp' stem & bowls with parallel 8.48 deg slant edges and transparent upper circular cutout -->
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 474 252 L 635 252 A 107 107 0 0 1 635 466 L 569 466 L 527 748 L 368 748 A 124 124 0 0 1 368 500 L 437 500 Z M 631 289 A 70 70 0 1 0 631 429 A 70 70 0 1 0 631 289 Z" />
+  <!-- Lower-left 'd' bowl cyan counter with matching parallel 8.48 deg right slant edge -->
+  <path fill="#5CE1E6" d="M 368 539 L 431.2 539 L 405.8 709 L 368 709 A 85 85 0 0 1 368 539 Z" />
+</svg>

@@ -1,0 +1,21 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "local.dashp.projects",
+    "Name": "dashP Projects",
+    "Description": "Your software project progress on the desktop. Fully offline.",
+    "Icon": "view-statistics",
+    "Category": "Development Tools",
+    "Version": "1.5.1",
+    "License": "MIT",
+    "Authors": [
+      {
+        "Name": "dashP"
+      }
+    ]
+  },
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "X-Plasma-FormFactors": [
+    "desktop"
+  ]
+}

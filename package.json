@@ -1,0 +1,56 @@
+{
+  "name": "dashp",
+  "productName": "dashP",
+  "version": "1.5.1",
+  "description": "An offline, personal software project dashboard",
+  "author": "dashP",
+  "license": "MIT",
+  "private": true,
+  "main": "dist/main/app.cjs",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "npm run build && node scripts/start.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/test.mjs",
+    "test:ui": "node scripts/smoke.mjs",
+    "test:desktop": "node scripts/desktop-smoke.mjs",
+    "scan": "tsx scripts/scan-projects.ts",
+    "package": "node scripts/package.mjs",
+    "package:linux": "npm run build && electron-builder --linux AppImage --x64 --publish never",
+    "package:rpm": "npm run build && electron-builder --linux dir --x64 --publish never && node scripts/package-rpm.mjs",
+    "package:windows": "npm run build && electron-builder --win nsis --x64 --publish never",
+    "package:plasma": "node scripts/package-plasma.mjs",
+    "postinstall": "electron-builder install-app-deps",
+    "format": "prettier --write src scripts tests package.json tsconfig.json electron-builder.yml README.md",
+    "format:check": "prettier --check \"src/**/*.{ts,tsx,js,css,html}\" \"scripts/*.{mjs,ts}\" \"tests/*.ts\"",
+    "test:tiles": "node scripts/tiles-smoke.mjs",
+    "test:startup": "node scripts/startup-smoke.mjs",
+    "install:plasma": "tsx scripts/install-plasma.ts"
+  },
+  "overrides": {
+    "minimatch@>=7.0.0 <11.0.1": "^11.0.8"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "electron": "^45.3.2",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.25.0",
+    "gridstack": "^12.0.0",
+    "lucide-react": "^0.468.0",
+    "playwright": "^1.56.0",
+    "prettier": "^3.10.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.0.0",
+    "zod": "^4.0.0"
+  },
+  "optionalDependencies": {
+    "koffi": "^2.15.2"
+  },
+  "desktopName": "dashp.desktop",
+  "homepage": "file:///opt/dashP/resources/README.md"
+}

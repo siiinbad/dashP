@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="view" type="String"><default>overall</default></entry>
+    <entry name="projectId" type="String"><default></default></entry>
+    <entry name="workspaceColors" type="Bool"><default>true</default></entry>
+    <entry name="accentColor" type="Color"><default>#f5f5f5</default></entry>
+    <entry name="backgroundColor" type="Color"><default>#0a0a0a</default></entry>
+    <entry name="backgroundOpacity" type="Int"><default>94</default><min>0</min><max>100</max></entry>
+  </group>
+</kcfg>
